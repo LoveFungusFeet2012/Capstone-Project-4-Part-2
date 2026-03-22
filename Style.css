@@ -1,0 +1,97 @@
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+    header {
+    background: black;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid red;
+}
+
+h1 {
+    color: red;
+}
+}
+.topnav a:hover {
+        background-color: #111;
+    }
+.section-light {
+    background-color: white;
+    color: beige;
+}
+.section-dark {
+    background-color: black;
+    color: navy;
+}
+
+.ptext {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align:center;
+}
+
+.ptext .border {
+    background-color: #112;
+    color: #ff2;
+    padding: 20px;
+}
+
+#search {
+    padding: 10px;
+    width: 250px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.filters button {
+    margin: 10px 5px;
+    padding: 10px 15px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.video-card {
+    background: #1a1a1a;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px red;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.buttons {
+    margin-top: 10px;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 8px 12px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
